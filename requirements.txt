@@ -1,0 +1,16 @@
+# VisionX – Python Package Requirements
+# Install with: pip install -r requirements.txt
+#
+# Tested on Python 3.13, Windows 11, CPU-only system.
+# PySide6 is the Qt6 GUI framework for the desktop application.
+# ultralytics provides the YOLO model and training/inference API.
+# opencv-python handles image and video reading/writing.
+# numpy is required by OpenCV and ultralytics (usually installed automatically).
+# pyinstaller is used to package the app into a Windows EXE.
+
+PySide6>=6.6.0
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pyinstaller>=6.0.0
+

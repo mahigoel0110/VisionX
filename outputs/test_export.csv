@@ -1,0 +1,4 @@
+Record ID,Session ID,File Name,File Type,Detection Date and Time,Object Names,Object-Wise Counts,Total Detected Objects,Unknown Objects,Confidence Threshold,Average Confidence,Output File Path
+3,b9b13cca-622a-45a4-9b1f-cdeae9b65491,test.jpg,image,2026-11-27 15:38:26,"bus, person","bus:1, person:2",3,0,0.55,0.820,outputs/test.jpg
+2,b889e80c-20fd-4056-b09a-cbf26d9ef831,WhatsApp Image 2026-11-26 at 22.09.20.jpeg,image,2026-11-26 22:10:51,"person, teddy bear","person:2, teddy bear:1",3,0,0.40,0.000,C:\Users\Admin\OneDrive\Desktop\Project_for_Internship\VisionX\outputs\WhatsApp Image 2026-11-26 at 22.09.20_detected.jpg
+1,8560b136-7a22-47ee-bc65-c84b643e1155,test_input.jpg,image,2026-11-26 19:47:21,none,none,0,0,0.40,0.000,outputs/test_annotated.jpg
